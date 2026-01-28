@@ -1,7 +1,5 @@
 import React from 'react'
 import LineItem from './LineItem';
-
-
 const ItemList = ({items,handleCheckBox,handleDelete}) => {
   return (
     <div>
@@ -9,6 +7,7 @@ const ItemList = ({items,handleCheckBox,handleDelete}) => {
         {items.map((items, index) => (
           <LineItem
           items={items}
+          key={items.id}
           handleCheckBox={handleCheckBox}
           handleDelete={handleDelete}
           />
